@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @zakariya
-- 👀 I’m interested in coding world and im trying to be the best
-- 🌱 I’m currently learning C and C++
-- 📫 you can contact me on email : elkharroubizakariya@gmail.com
-- ⚡ Fact: ...
+# Hi, I'm Zakariya El Kharroubi
 
-<!---
-zel-khar/zel-khar is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software engineering student at 42, interested in systems programming, backend development, and building practical tools in C and C++.
+
+## Projects
+
+- [IgranSense](https://github.com/zaroubi/IgranSense123) - Irrigation decision-support platform
+- [cub3d](https://github.com/zaroubi/cub3d_ta9riban) - Raycasting project
+- [minishell](https://github.com/zaroubi/minishell_project) - Unix shell implementation
+- [philosophers](https://github.com/zaroubi/philosophers) - Threading and synchronization project
+- [push_swap](https://github.com/zaroubi/push_swap) - Stack sorting algorithm
+- [libft](https://github.com/zaroubi/LIBFT) - Custom C library
+
+## Contact
+
+- Email: elkharroubizakariya@gmail.com
